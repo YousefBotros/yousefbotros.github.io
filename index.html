@@ -1,218 +1,262 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="theme-color" content="#071A33" />
-  <meta name="description" content="Yousef Botros — AI Production Engineer with Mobile AI Integration | LLMs • RAG • Computer Vision • Flutter" />
-  <title>Yousef Botros | AI Production Engineer</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1424">
+  <title>Yousef Botros | AI &amp; Backend Engineer</title>
+  <meta name="description" content="Yousef Botros, AI and backend engineer in Cairo. I build RAG and agent platforms end to end and measure that they work.">
+  <meta property="og:title" content="Yousef Botros | AI & Backend Engineer">
+  <meta property="og:description" content="RAG and agent platforms, built end to end and measured. Latest: NexusAI v1.0.0.">
+  <meta property="og:image" content="https://yousefbotros.github.io/assets/yousef.jpg">
+  <meta property="og:type" content="website">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=League+Spartan:wght@600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="bg-geo" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
 
-  <header class="header">
+  <header class="header" id="header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Go to top">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-name">Yousef Botros</span>
-      </a>
-
-      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav class="nav" id="nav" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
+      <a class="brand" href="#top">Yousef Botros<span class="brand-dot">.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#work">Work</a>
         <a href="#experience">Experience</a>
-        <a href="#certs">Certifications</a>
+        <a href="#skills">Skills</a>
+        <a href="#certs">Certificates</a>
         <a href="#contact">Contact</a>
-        <a class="pill" href="https://www.github.com/yousefbotros" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="nav-cta" href="https://github.com/YousefBotros" target="_blank" rel="noreferrer">GitHub ↗</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <!-- HERO SECTION -->
+    <!-- HERO -->
     <section class="hero" id="top">
       <div class="container hero-grid">
-        <div class="hero-left">
-          <p class="eyebrow">AI Production Engineer • LLMs • RAG • Computer Vision • Flutter</p>
-          <h1>Production AI & agentic systems that deliver real results.</h1>
-          <p class="lede">
-            I architect, deploy, and optimize production-grade AI — LLM agents, RAG pipelines, multimodal search — 
-            then integrate them into real‑world mobile and web applications with measurable performance and reliability.
+        <div class="hero-copy">
+          <p class="eyebrow reveal-load" style="--d:0">AI Engineer · Backend · Cairo, Egypt</p>
+          <h1 class="reveal-load" style="--d:1">I build AI systems<br>and <em>measure</em> that they work.</h1>
+          <p class="lede reveal-load" style="--d:2">
+            I ship retrieval and agent platforms end to end: search, authorization, evaluation, tests and
+            deployment. My latest, <a href="#nexusai">NexusAI</a>, answers company questions with citations
+            and turns a one-sentence expense into an approved ERP entry.
           </p>
-
-          <div class="hero-actions">
-            <a class="btn primary" href="#projects">See Projects</a>
-            <a class="btn ghost" href="#contact">Contact</a>
-            <button class="btn ghost" id="copyEmail" type="button" data-copy="yousefbotros212@gmail.com">Copy Email</button>
-            <a class="btn link" href="https://www.linkedin.com/in/yousef-botros" target="_blank" rel="noreferrer">LinkedIn →</a>
+          <div class="actions reveal-load" style="--d:3">
+            <a class="btn primary" href="#nexusai">See NexusAI</a>
+            <button class="btn ghost" id="copyEmail" type="button" data-copy="yousefbotros212@gmail.com">Copy email</button>
+            <a class="btn text" href="https://www.linkedin.com/in/yousef-botros" target="_blank" rel="noreferrer">LinkedIn ↗</a>
           </div>
 
-          <div class="chips">
-            <span class="chip">RAG + FAISS</span>
-            <span class="chip">LLM Agents (CrewAI)</span>
-            <span class="chip">ONNX + Quantization</span>
-            <span class="chip">FastAPI + Docker</span>
-            <span class="chip">Multimodal (CLIP)</span>
-          </div>
-
-          <div class="stats-grid">
-            <div class="stat-card"><div class="stat-num">F1 0.90</div><div class="stat-label">Transformer fine-tuning (12k samples)</div></div>
-            <div class="stat-card"><div class="stat-num">55% → 75%</div><div class="stat-label">RAG accuracy uplift (FAISS)</div></div>
-            <div class="stat-card"><div class="stat-num">mAP 0.79</div><div class="stat-label">YOLO-style CV model (18k images)</div></div>
-            <div class="stat-card"><div class="stat-num">240ms → 90ms</div><div class="stat-label">ONNX p95 inference optimization</div></div>
-            <div class="stat-card"><div class="stat-num">99.2%</div><div class="stat-label">Crash-free sessions (Flutter)</div></div>
-            <div class="stat-card"><div class="stat-num">900+</div><div class="stat-label">Event registrations (7 sessions)</div></div>
-          </div>
+          <dl class="metrics reveal-load" style="--d:4">
+            <div><dt><span class="count" data-to="0.918" data-dec="3">0.918</span></dt><dd>Recall@5 on a 92-question golden set</dd></div>
+            <div><dt><span class="count" data-to="0">0</span></dt><dd>restricted documents ever retrieved</dd></div>
+            <div><dt><span class="count" data-to="36">36</span><small> req/s</small></dt><dd>at 150 users, 0 failures</dd></div>
+            <div><dt><span class="count" data-to="2000">2,000</span><small>+</small></dt><dd>automated tests</dd></div>
+          </dl>
         </div>
 
-        <aside class="hero-right" aria-label="Profile">
-          <div class="profile-card">
-            <div class="profile-frame">
-              <img src="assets/profile.jpg" alt="Yousef Botros" loading="lazy" />
+        <figure class="portrait reveal-load" style="--d:2" id="portrait">
+          <div class="portrait-frame">
+            <img src="assets/yousef.jpg" alt="Yousef Botros" width="720" height="900">
+          </div>
+          <figcaption>
+            <span class="status-dot" aria-hidden="true"></span> Open to AI and backend roles
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="marquee" aria-label="Technologies">
+        <div class="marquee-track">
+          <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Qdrant</span><span>LangGraph</span><span>RAG</span><span>Redis</span><span>Celery</span><span>Docker</span><span>GitHub Actions</span><span>Prometheus</span><span>Grafana</span><span>Terraform</span><span>PyTorch</span><span>OpenCV</span><span>Ollama</span><span>Flutter</span>
+          <span aria-hidden="true">Python</span><span aria-hidden="true">FastAPI</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">Qdrant</span><span aria-hidden="true">LangGraph</span><span aria-hidden="true">RAG</span><span aria-hidden="true">Redis</span><span aria-hidden="true">Celery</span><span aria-hidden="true">Docker</span><span aria-hidden="true">GitHub Actions</span><span aria-hidden="true">Prometheus</span><span aria-hidden="true">Grafana</span><span aria-hidden="true">Terraform</span><span aria-hidden="true">PyTorch</span><span aria-hidden="true">OpenCV</span><span aria-hidden="true">Ollama</span><span aria-hidden="true">Flutter</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED: NEXUSAI -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">01 · Featured work</p>
+          <h2>NexusAI <span class="tag-release">v1.0.0</span></h2>
+          <p class="muted">An enterprise RAG and agent platform. Multi-tenant, evaluated, load-tested, and shipped on hardened Docker images.</p>
+        </header>
+
+        <article class="feature" id="nexusai">
+          <div class="feature-media reveal">
+            <img src="https://raw.githubusercontent.com/YousefBotros/nexusai/main/docs/images/nexusai-demo.gif" alt="NexusAI demo: an employee asks policy questions and gets cited answers" loading="lazy" width="960" height="600">
+          </div>
+
+          <div class="pipeline reveal" aria-label="How a question is answered">
+            <div class="pipe-step"><span class="pipe-k">01</span>Question</div>
+            <div class="pipe-step"><span class="pipe-k">02</span>Postgres decides<br>who may read what</div>
+            <div class="pipe-step"><span class="pipe-k">03</span>Hybrid search<br>dense + sparse</div>
+            <div class="pipe-step"><span class="pipe-k">04</span>Rerank<br>top 8 of 30</div>
+            <div class="pipe-step accent"><span class="pipe-k">05</span>Cited answer<br>or honest “I don’t know”</div>
+            <div class="pipe-line" aria-hidden="true"><span class="pulse"></span></div>
+          </div>
+
+          <div class="feature-grid">
+            <div class="feature-card reveal">
+              <h3>Retrieval that earns trust</h3>
+              <p>Hybrid dense + sparse search with RRF fusion and reranking lifted NDCG@10 from <b>0.550 to 0.756</b>. Answer correctness 0.875 under a calibrated LLM judge.</p>
             </div>
-            <div class="profile-under">
-              <h2 class="profile-name">Yousef Botros</h2>
-              <p class="profile-role">AI Production Engineer with Mobile AI Integration</p>
-              <div class="profile-links">
-                <a href="https://www.github.com/yousefbotros" target="_blank" rel="noreferrer">GitHub</a>
-                <span class="dot">•</span>
-                <a href="https://www.linkedin.com/in/yousef-botros" target="_blank" rel="noreferrer">LinkedIn</a>
-              </div>
-              <div class="profile-subtitle">Core Focus</div>
-              <div class="profile-pills">
-                <span>AI Agents</span><span>Multimodal AI</span><span>RAG Systems</span>
-                <span>LLM Deployment</span><span>Computer Vision</span><span>Flutter</span>
-              </div>
-              <div class="profile-subtitle">Inputs I handle</div>
-              <div class="profile-pills">
-                <span>PDFs</span><span>Images</span><span>Audio/Voice</span>
-                <span>YouTube</span><span>Documents</span><span>Spreadsheets</span>
-              </div>
-              <div class="profile-row"><span class="profile-row-k">Location</span><span class="profile-row-v">Cairo, Egypt</span></div>
+            <div class="feature-card reveal">
+              <h3>An agent with a human in the loop</h3>
+              <p>A LangGraph agent turns “taxi to the client, 19.50 USD” into a claim, checks it against the written policy, and pauses for the right approver before an idempotent ERP submission.</p>
+            </div>
+            <div class="feature-card reveal">
+              <h3>Security that holds when the model doesn’t</h3>
+              <p>Tenant isolation and fail-closed authorization in Postgres. <b>57 prompt-injection attacks, 0 unauthorized actions</b>, even with every heuristic defence switched off.</p>
+            </div>
+            <div class="feature-card reveal">
+              <h3>Built to run</h3>
+              <p>Load testing found an event-loop bug: <b>1.7 → 36 req/s</b> after the fix. CI gate, Prometheus alerts, circuit breakers, dead-letter replay, about $0.0008 per answer.</p>
             </div>
           </div>
-        </aside>
+
+          <div class="feature-links reveal">
+            <a class="btn primary" href="https://github.com/YousefBotros/nexusai" target="_blank" rel="noreferrer">View the code ↗</a>
+            <a class="btn ghost" href="https://github.com/YousefBotros/nexusai/blob/main/docs/architecture.md" target="_blank" rel="noreferrer">Architecture ↗</a>
+            <a class="btn text" href="https://github.com/YousefBotros/nexusai/blob/main/docs/reports/evaluation-report.md" target="_blank" rel="noreferrer">Evaluation report ↗</a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- ABOUT SECTION -->
-    <section class="section" id="about">
+    <!-- MORE PROJECTS -->
+    <section class="section tight" id="projects">
       <div class="container">
-        <div class="section-head">
-          <h2>Professional Summary</h2>
-          <p class="muted">AI engineer specialized in agentic workflows, RAG, multimodal systems, and production MLOps. I close the gap between research and reliable deployment — from FastAPI backends to ONNX optimization and Flutter frontends.</p>
-        </div>
-        <div class="grid three">
-          <article class="card"><h3>AI Agents & RAG</h3><p class="muted">Multi‑agent orchestration (CrewAI), retrieval‑augmented generation with FAISS/ChromaDB, memory‑aware LLM chains, and context injection for factual accuracy.</p></article>
-          <article class="card"><h3>Multimodal & CV</h3><p class="muted">CLIP‑based video retrieval, vision transformers, object detection pipelines (YOLO style), ONNX export and quantization for edge‑ready inference.</p></article>
-          <article class="card"><h3>Production & Mobile</h3><p class="muted">FastAPI + Docker serving, CI/CD, monitoring, and Flutter integration — delivering AI features inside stable, high‑performance mobile apps.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS SECTION -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-head"><h2>Skills</h2><p class="muted">Grouped for recruiters and real delivery.</p></div>
-        <div class="grid three">
-          <article class="card"><h3>AI / ML</h3><div class="tags"><span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">CrewAI</span><span class="tag">Transformers</span><span class="tag">Embeddings</span><span class="tag">CLIP</span><span class="tag">Computer Vision</span><span class="tag">Object Detection</span><span class="tag">Fine‑tuning</span></div></article>
-          <article class="card"><h3>Production / MLOps</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">Docker</span><span class="tag">ONNX</span><span class="tag">Quantization</span><span class="tag">FAISS</span><span class="tag">ChromaDB</span><span class="tag">CI/CD</span><span class="tag">Linux</span><span class="tag">Git</span></div></article>
-          <article class="card"><h3>Mobile & Integration</h3><div class="tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">REST APIs</span><span class="tag">Firebase</span><span class="tag">Cubit</span><span class="tag">Clean Architecture</span></div></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS SECTION -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head"><h2>Flagship Projects</h2><p class="muted">Production‑oriented AI systems, agents, and multimodal applications.</p></div>
-        <div class="grid two">
-          <article class="card project wide">
-            <div class="badge gold">Healthcare AI</div>
-            <h3>MedCare AI — RAG Healthcare Assistant</h3>
-            <p class="muted">Multimodal platform accepting text, voice, PDFs, images, and spreadsheets. RAG pipeline with FAISS (10ms retrieval), bilingual LLM (Ollama), Whisper transcription, and Streamlit deployment. Reduces manual document search by 70% while preserving privacy.</p>
-            <div class="meta"><span>LangChain</span><span>Ollama</span><span>FAISS</span><span>Streamlit</span><span>Whisper</span></div>
+        <header class="section-head reveal">
+          <p class="kicker">02 · More projects</p>
+          <h2>Other things I’ve built</h2>
+        </header>
+        <div class="cards">
+          <article class="card reveal">
+            <p class="card-tag">Healthcare · Mobile + AI</p>
+            <h3>MedCare AI</h3>
+            <p class="muted">A Flutter app for patients, doctors, pharmacies and admins: 39 screens, bookings, a pharmacy store, license verification. Plus a bilingual Arabic/English medical assistant on local LLMs that reads PDFs and images, takes voice input, and flags red-flag symptoms.</p>
+            <p class="stack">Flutter · SQLite · Python · Ollama · LLaVA · Whisper</p>
           </article>
-          <article class="card project">
-            <div class="badge cyan">Multimodal AI</div>
+          <article class="card reveal">
+            <p class="card-tag">Multimodal retrieval</p>
             <h3>CLIP Video Retrieval</h3>
-            <ul class="bullets"><li>Text‑to‑video frame retrieval using CLIP embeddings + FAISS indexing (sub‑100ms latency)</li><li>Gradio UI for interactive search across thousands of frames</li><li>Demonstrates production‑ready multimodal retrieval</li></ul>
-            <div class="meta"><span>PyTorch</span><span>CLIP</span><span>FAISS</span><span>Gradio</span></div>
+            <p class="muted">Search video frames with plain text: CLIP embeddings indexed in FAISS, with a Gradio interface for interactive search across thousands of frames.</p>
+            <p class="stack">PyTorch · CLIP · FAISS · Gradio</p>
           </article>
-          <article class="card project">
-            <div class="badge blue">AI Agents</div>
-            <h3>Telegram RAG Bot (Agentic Workflow)</h3>
-            <ul class="bullets"><li>LangChain + ChromaDB vector memory with conversation context</li><li>Document ingestion (PDF/TXT) and RAG pipeline for factual answers</li><li>Production deployment on Telegram with memory and tool use</li></ul>
-            <div class="meta"><span>LangChain</span><span>Ollama</span><span>ChromaDB</span><span>python‑telegram‑bot</span></div>
-          </article>
-          <article class="card project">
-            <div class="badge">Education AI</div>
-            <h3>AI Knowledge Assistant</h3>
-            <ul class="bullets"><li>FastAPI microservice ingesting PDFs, images, YouTube links → RAG‑style Q&A</li><li>Hybrid text extraction + ngrok tunneling + Docker</li><li><strong>100 pages/sec processing, 500ms query response</strong>, 99.9% uptime</li></ul>
-            <div class="meta"><span>FastAPI</span><span>LangChain</span><span>Ollama</span><span>Docker</span></div>
+          <article class="card reveal">
+            <p class="card-tag">Agents</p>
+            <h3>Telegram RAG Bot</h3>
+            <p class="muted">A Telegram assistant that answers from your PDFs and notes, with ChromaDB vector memory and conversation context.</p>
+            <p class="stack">LangChain · Ollama · ChromaDB · python-telegram-bot</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE SECTION -->
+    <!-- EXPERIENCE -->
     <section class="section" id="experience">
       <div class="container">
-        <div class="section-head"><h2>Experience</h2><p class="muted">Measurable outcomes in AI and mobile engineering.</p></div>
-        <div class="timeline">
-          <div class="t-item"><div class="t-dot"></div><div class="t-content card"><div class="t-top"><h3>Community Ambassador — iCareer</h3><span class="t-date">Sep 2025 – Present</span></div><ul class="bullets"><li>Grew registrations to 900+ across 7 sessions through strategic outreach and campaign coordination.</li></ul><div class="meta"><span>Community</span><span>Leadership</span></div></div></div>
-          <div class="t-item"><div class="t-dot"></div><div class="t-content card"><div class="t-top"><h3>NLP Engineer Intern — NTI</h3><span class="t-date">Aug 2025 – Oct 2025</span></div><ul class="bullets"><li>Fine‑tuned transformers → F1 0.90 on 12k samples.</li><li>Built FAISS RAG pipeline lifting accuracy 55% → 75%.</li><li>Deployed FastAPI microservice with p95 ~180ms.</li></ul><div class="meta"><span>Transformers</span><span>RAG</span><span>FastAPI</span><span>Docker</span></div></div></div>
-          <div class="t-item"><div class="t-dot"></div><div class="t-content card"><div class="t-top"><h3>Flutter Intern — Sprints</h3><span class="t-date">Jul 2025 – Sep 2025</span></div><ul class="bullets"><li>Built 18+ screens across 6 modules with REST APIs & clean architecture.</li><li>Reduced code duplication ~30%, improved cold start ~22%.</li></ul><div class="meta"><span>Flutter</span><span>Dart</span><span>REST APIs</span><span>Clean Architecture</span></div></div></div>
+        <header class="section-head reveal">
+          <p class="kicker">03 · Experience</p>
+          <h2>Where I’ve worked</h2>
+        </header>
+        <ol class="timeline" id="timeline">
+          <li class="t-item reveal">
+            <div class="t-when">Sep 2025 – Present</div>
+            <div class="t-body"><h3>Community Ambassador <span>· iCareer</span></h3>
+              <p class="muted">Grew registrations to 900+ across 7 sessions through outreach and campaign coordination.</p></div>
+          </li>
+          <li class="t-item reveal">
+            <div class="t-when">Aug 2025 – Oct 2025</div>
+            <div class="t-body"><h3>NLP Engineer Intern <span>· NTI</span></h3>
+              <p class="muted">Fine-tuned transformers to F1 0.90 on 12k samples; built a FAISS RAG pipeline that lifted accuracy from 55% to 75%; deployed a FastAPI microservice.</p></div>
+          </li>
+          <li class="t-item reveal">
+            <div class="t-when">Jul 2025 – Sep 2025</div>
+            <div class="t-body"><h3>Flutter Intern <span>· Sprints</span></h3>
+              <p class="muted">Built 18+ screens across 6 modules with REST APIs and clean architecture.</p></div>
+          </li>
+          <li class="t-item reveal">
+            <div class="t-when">Sep 2024 – Sep 2025</div>
+            <div class="t-body"><h3>ROV Computer Vision Developer <span>· Hydrotron</span></h3>
+              <p class="muted">Underwater vision pipelines in Python and OpenCV: analyzed 1,000+ test images for low light and noise, and built detection that reached over 90% accuracy at under 200 ms per frame.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section tight" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">04 · Skills</p>
+          <h2>What I work with</h2>
+        </header>
+        <div class="skills">
+          <div class="skill-group reveal"><h3>Backend</h3><p>Python, FastAPI, async SQLAlchemy, Alembic, Celery, Pydantic, REST APIs, C++, Java, SQL</p></div>
+          <div class="skill-group reveal"><h3>AI &amp; LLMs</h3><p>RAG, LangGraph, LangChain, hybrid search, reranking, LLM evaluation, prompt engineering, Ollama, Hugging Face</p></div>
+          <div class="skill-group reveal"><h3>ML &amp; Vision</h3><p>PyTorch, TensorFlow, Keras, scikit-learn, Transformers, CNNs, OpenCV, object detection, CLIP</p></div>
+          <div class="skill-group reveal"><h3>Data</h3><p>PostgreSQL, Qdrant, Redis, FAISS, ChromaDB, SQLite</p></div>
+          <div class="skill-group reveal"><h3>DevOps &amp; Cloud</h3><p>Docker, Docker Compose, GitHub Actions, Terraform, Prometheus, Grafana, Pytest, AWS, Oracle Cloud</p></div>
+          <div class="skill-group reveal"><h3>Mobile</h3><p>Flutter, Dart, Provider, GoRouter</p></div>
         </div>
       </div>
     </section>
 
-    <!-- CERTIFICATIONS SECTION -->
-    <section class="section" id="certs">
+    <!-- CERTIFICATES + EDUCATION -->
+    <section class="section tight" id="certs">
       <div class="container">
-        <div class="section-head"><h2>Certifications & Education</h2><p class="muted">Industry‑recognized credentials and academic foundation.</p></div>
-        <div class="grid two">
-          <article class="card"><h3>Certifications</h3><ul class="bullets"><li>IBM Generative AI Professional Certificate</li><li>IBM Agentic AI & RAG Professional Certificate</li><li>AWS Certified Machine Learning — Associate</li><li>Oracle Certified Generative AI Professional</li><li>Huawei HCIA-AI V3.5</li><li>NVIDIA — Building LLM Apps with Prompt Engineering</li></ul></article>
-          <article class="card"><h3>Education</h3><ul class="bullets"><li>Bachelor's in Artificial Intelligence (2022–2026)</li><li>Egyptian Russian University (ERU)</li></ul></article>
+        <header class="section-head reveal">
+          <p class="kicker">05 · Certificates &amp; education</p>
+          <h2>Credentials</h2>
+        </header>
+        <div class="creds">
+          <ul class="cert-list reveal">
+            <li><b>AWS</b> Certified Machine Learning Engineer – Associate</li>
+            <li><b>AWS</b> Certified AI Practitioner</li>
+            <li><b>Oracle</b> OCI 2025 Generative AI Professional</li>
+            <li><b>IBM</b> Generative AI Professional Certificate</li>
+            <li><b>IBM</b> Agentic AI &amp; RAG Professional Certificate</li>
+            <li><b>Huawei</b> HCIA-AI V3.5</li>
+            <li><b>NVIDIA</b> Building LLM Apps with Prompt Engineering</li>
+          </ul>
+          <div class="edu reveal">
+            <p class="card-tag">Education</p>
+            <h3>B.Sc. Artificial Intelligence</h3>
+            <p class="muted">Egyptian Russian University (ERU) · 2022 – 2026</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT SECTION -->
-    <section class="section" id="contact">
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
       <div class="container">
-        <div class="section-head"><h2>Contact</h2><p class="muted">Let's build intelligent systems together.</p></div>
-        <div class="grid one">
-          <article class="card">
-            <h3>Details</h3>
-            <div class="contact-list">
-              <div><span>Email</span><a href="mailto:yousefbotros212@gmail.com">yousefbotros212@gmail.com</a></div>
-              <div><span>Phone</span><a href="tel:+201276363961">+20 127 636 3961</a></div>
-              <div><span>LinkedIn</span><a target="_blank" href="https://www.linkedin.com/in/yousef-botros">linkedin.com/in/yousef-botros</a></div>
-              <div><span>GitHub</span><a target="_blank" href="https://github.com/yousefbotros">github.com/yousefbotros</a></div>
-              <div><span>Languages</span><span>Arabic (Native), English (Professional)</span></div>
-            </div>
-            <div class="btn-row"><a class="btn primary" href="mailto:yousefbotros212@gmail.com">Email me</a><a class="btn ghost" target="_blank" href="https://www.linkedin.com/in/yousef-botros">Message on LinkedIn</a></div>
-          </article>
+        <div class="contact-box reveal">
+          <p class="kicker">06 · Contact</p>
+          <h2>Let’s build something<br><em>that works.</em></h2>
+          <a class="contact-mail" href="mailto:yousefbotros212@gmail.com">yousefbotros212@gmail.com</a>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/yousef-botros" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/YousefBotros" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
         </div>
-        <footer class="footer"><span>© <span id="year"></span> Yousef Botros</span><span class="dot">•</span><a href="#top">Back to top</a></footer>
+        <footer class="footer">
+          <span>© <span id="year"></span> Yousef Botros · Cairo</span>
+          <a href="#top">Back to top ↑</a>
+        </footer>
       </div>
     </section>
   </main>
 
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
 </body>
 </html>
